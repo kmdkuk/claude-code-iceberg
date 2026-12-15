@@ -1,4 +1,4 @@
-# iceberg-claude-code
+# claude-code-iceberg
 
 An [Iceberg](https://github.com/cocopon/iceberg.vim) color theme for the Claude app (desktop and mobile), packaged as a Claude Code mod. It ships both a dark (night) and a light (day) variant of the cool blue-gray palette.
 
@@ -11,16 +11,16 @@ The palette is based on [Iceberg](https://github.com/cocopon/iceberg.vim) by [co
 At the prompt of a terminal Claude Code session:
 
 ```
-/plugin install iceberg-theme --marketplace kmdkuk/iceberg-claude-code
+/plugin install iceberg-theme --marketplace kmdkuk/claude-code-iceberg
 ```
 
 From a shell:
 
 ```
-claude plugin install iceberg-theme --marketplace kmdkuk/iceberg-claude-code
+claude plugin install iceberg-theme --marketplace kmdkuk/claude-code-iceberg
 ```
 
-In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `kmdkuk/iceberg-claude-code`, then Add plugin.
+In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `kmdkuk/claude-code-iceberg`, then Add plugin.
 
 ## License
 
