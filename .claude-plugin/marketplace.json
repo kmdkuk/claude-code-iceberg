@@ -1,5 +1,5 @@
 {
   "name": "claude-code-iceberg",
   "owner": { "name": "kmdkuk" },
-  "plugins": [{ "name": "iceberg-theme", "source": "./" }]
+  "plugins": [{ "name": "claude-code-iceberg", "source": "./" }]
 }

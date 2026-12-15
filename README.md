@@ -11,13 +11,13 @@ The palette is based on [Iceberg](https://github.com/cocopon/iceberg.vim) by [co
 At the prompt of a terminal Claude Code session:
 
 ```
-/plugin install iceberg-theme --marketplace kmdkuk/claude-code-iceberg
+/plugin install claude-code-iceberg --marketplace kmdkuk/claude-code-iceberg
 ```
 
 From a shell:
 
 ```
-claude plugin install iceberg-theme --marketplace kmdkuk/claude-code-iceberg
+claude plugin install claude-code-iceberg --marketplace kmdkuk/claude-code-iceberg
 ```
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `kmdkuk/claude-code-iceberg`, then Add plugin.
